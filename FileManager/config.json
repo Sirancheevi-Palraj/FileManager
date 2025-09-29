@@ -1,0 +1,17 @@
+﻿{
+  "BaseFolder": "F:\\test",
+  "Rules": [
+    {
+      "TargetFolder": "HR",
+      "Patterns": [ "payslip", "offer" ]
+    },
+    {
+      "TargetFolder": "Personal Documents",
+      "Patterns": [ "aadhaar", "pan" ]
+    },
+    {
+      "TargetFolder": "Finance",
+      "Patterns": [ "invoice", "bill" ]
+    }
+  ]
+}
